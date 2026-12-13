@@ -27,8 +27,6 @@ app = Flask(__name__)
 # PART A - HARDCODED SECRETS  (secret scanners: Gitleaks, detect-secrets,
 #          SonarQube for IDE secret rules, GitHub secret scanning)
 # ---------------------------------------------------------------------------
-AWS_ACCESS_KEY_ID = "AKIAQ7Y3N5XZ2LK4PW8D"                       # fake
-AWS_SECRET_ACCESS_KEY = "u8Jq2Lr9Xc4Vb7Nm1Kz5Hy3Tg6Fd0Sa8Pq2We4Rt"  # fake
 GITHUB_TOKEN = "ghp_Zx8Kq3Lm7Np2Rt6Vw9Yb4Cd1Fg5Hj0Ks3Mn7Q"     # fake
 DB_PASSWORD = "Admin@12345"                                    # hardcoded password
 SLACK_WEBHOOK = "https://hooks.slack.com/services/T0FAKE001/B0FAKE002/Xy7Zq3Lm9Np2Rt6Vw8Kb4Cd1"  # fake
